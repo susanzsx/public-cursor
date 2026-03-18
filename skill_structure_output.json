@@ -1,0 +1,107 @@
+{
+  "version": 1,
+  "always_apply": [
+    "Query Optimization",
+    "Tool Selection Heuristics",
+    "Workspace Navigation",
+    "Auth Token Management"
+  ],
+  "tiers": [
+    {
+      "priority": "P0",
+      "name": "Core Skills - High Volume",
+      "estimated_impact": 438,
+      "skills": [
+        {
+          "category": "Computer Vision & ML",
+          "estimated_sessions": 179,
+          "skills": [
+            "Guardian CV Service",
+            "CV Model Evaluation",
+            "Liveness Ensemble",
+            "Card Detection & OCR"
+          ]
+        },
+        {
+          "category": "Data Analysis & SQL",
+          "estimated_sessions": 97,
+          "skills": [
+            "ODPS SQL Patterns",
+            "Pandas Data Processing",
+            "DataVisor Risk Analysis"
+          ]
+        },
+        {
+          "category": "Meta-Skills",
+          "estimated_sessions": 162,
+          "skills": [
+            "Query Optimization",
+            "Tool Selection Heuristics",
+            "Workspace Navigation",
+            "Auth Token Management"
+          ]
+        }
+      ]
+    },
+    {
+      "priority": "P1",
+      "name": "High Impact - Moderate Volume",
+      "estimated_impact": 66,
+      "skills": [
+        {
+          "category": "Web Development",
+          "estimated_sessions": 66,
+          "skills": [
+            "Next.js + Supabase Patterns",
+            "Vibe Track Platform"
+          ]
+        }
+      ]
+    },
+    {
+      "priority": "P2",
+      "name": "Specialized - Lower Volume",
+      "estimated_impact": 31,
+      "skills": [
+        {
+          "category": "DevOps & Pipelines",
+          "estimated_sessions": 16,
+          "skills": [
+            "AAI Pipeline Debugging",
+            "ODPS–OSS Integration"
+          ]
+        },
+        {
+          "category": "Fraud & Risk Analysis",
+          "estimated_sessions": 15,
+          "skills": [
+            "Bybit Risk Monitor",
+            "Fraud Case Drilldown"
+          ]
+        }
+      ]
+    }
+  ],
+  "suggestions": [
+    {
+      "action": "cleanup",
+      "target": ["test skill", "testing search skill"],
+      "reason": "Empty private skills creating noise in inventory"
+    },
+    {
+      "action": "consolidate",
+      "target": ["DataVisor Risk Analysis", "DataVisor deviceRiskDetail Analysis"],
+      "reason": "Potential duplication - consider merging into single comprehensive skill"
+    },
+    {
+      "action": "consolidate",
+      "target": ["Bybit Risk Monitor", "Bybit Daily Risk Monitor"],
+      "reason": "Potential duplication - consider merging into single comprehensive skill"
+    },
+    {
+      "action": "review",
+      "target": ["Standard Report Format & Multi-Channel Delivery"],
+      "reason": "Cross-cutting skill - ensure it's accessible across all relevant categories"
+    }
+  ]
+}
