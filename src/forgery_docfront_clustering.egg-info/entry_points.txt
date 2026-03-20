@@ -1,2 +1,0 @@
-[console_scripts]
-docfront-cluster = forgery_pipeline.cli:main
