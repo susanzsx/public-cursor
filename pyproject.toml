@@ -1,0 +1,12 @@
+ [project]
+ name = "atlas-heartbeat"
+ version = "0.1.0"
+ description = "Local heartbeat runner that renders professional HTML status emails."
+ requires-python = ">=3.12"
+ dependencies = []
+ 
+ [project.scripts]
+ atlas-heartbeat = "atlas_heartbeat.cli:main"
+ 
+ [tool.ruff]
+ line-length = 100
