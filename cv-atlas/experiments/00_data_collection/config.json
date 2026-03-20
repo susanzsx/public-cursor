@@ -1,0 +1,11 @@
+{
+  "phase": 1,
+  "name": "data_collection",
+  "gpu_preference": "cuda:2",
+  "notes": "Use Pipeline tool against eKYC to download bypass cases; organize under data/forgery_cases and data/genuine_cases.",
+  "reference_paths": {
+    "embedding_pipeline": "/mnt/nas/public2/simon/repos/cv-tdd-core/tdd/workflow/idv_embedding_v2/embedding_pipeline.py",
+    "background_model": "tdd/utils/algo/background_model.py",
+    "embedding_core": "tdd/workflow/common/embedding.py"
+  }
+}
