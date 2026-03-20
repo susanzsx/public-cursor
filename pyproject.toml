@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "card-template-reuse"
+version = "0.1.0"
+description = "Doc-front card template reuse detection via face-masked CLIP embeddings + clustering"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Atlas (Cursor Cloud Agent)" }]
+
+dependencies = [
+  "numpy>=1.24",
+  "pillow>=10.0",
+  "opencv-python-headless>=4.8",
+  "scikit-learn>=1.4",
+  "tqdm>=4.66",
+  "open-clip-torch>=2.24",
+  "torch>=2.1",
+]
+
+[project.scripts]
+card-template-reuse = "card_template_reuse.cli:main"
+
