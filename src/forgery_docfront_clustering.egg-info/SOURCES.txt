@@ -1,0 +1,16 @@
+README.md
+pyproject.toml
+src/forgery_docfront_clustering.egg-info/PKG-INFO
+src/forgery_docfront_clustering.egg-info/SOURCES.txt
+src/forgery_docfront_clustering.egg-info/dependency_links.txt
+src/forgery_docfront_clustering.egg-info/entry_points.txt
+src/forgery_docfront_clustering.egg-info/requires.txt
+src/forgery_docfront_clustering.egg-info/top_level.txt
+src/forgery_pipeline/__init__.py
+src/forgery_pipeline/cli.py
+src/forgery_pipeline/clustering.py
+src/forgery_pipeline/embeddings.py
+src/forgery_pipeline/masking.py
+tests/test_clustering.py
+tests/test_embeddings.py
+tests/test_masking.py
